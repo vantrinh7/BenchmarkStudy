@@ -28,5 +28,5 @@ My expertise is provided in the following. <br>
 
 * **Additional tasks (ubiquitinstructure.ipynb)**: This is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from Jupyter Notebook and shows the molecular structure of ubiquitin and atoms of interest in red.
 
-![MolecularStructure](structure.gif)
 
+<img src="structure.gif" width="200">
