@@ -26,7 +26,7 @@ My expertise is provided in the following. <br>
   
 * **Analysis of responses from current frontier models (Claude, ChatGPT, Gemini)**: This file contains the responses from Claude Sonnet 5.5., GPT 6, and Gemini 3.8 Flash when presented with the task and an analysis of the responses. 
 
-* **Additional tasks (ubiquitinstructure.ipynb)**: This is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from the Jupyter Notebook file and shows the molecular structure of ubiquitin and red bubbles as several atoms of interest.
+* **Additional tasks (ubiquitinstructure.ipynb)**: This is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from the Jupyter Notebook file and shows the molecular structure of ubiquitin and several red bubbles as atoms of interest.
 
 
 <img src="structure.gif" width="400">
