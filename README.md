@@ -14,7 +14,7 @@ My expertise is provided in the following. <br>
 * **Basic science knowledge**: With a bachelor’s degree in biochemistry, I can provide expertise in questions that command the use of textbook biochemistry knowledge. <br>
 * **Research-backed judgement**: I have multiple years of research, wet lab work, and co-authored publications. I can synthesize scientific studies and provide judgement backed by peer-reviewed studies. <br>
 * **Teaching experience**: With previous experience in teaching, I can identify knowledge gaps and provide guidance on filling those gaps.
-* **Model training experience**: I have previous experience in training frontier models in tasks such as creating prompts, evaluating side-by-side, ranking outputs, code debugging, and evaluating STEM queries. I can recognize where the models may struggle. <br>
+* **Model training experience**: I have previous experience in training frontier models in tasks such as creating prompts, evaluating side-by-side, ranking outputs, code debugging, and evaluating STEM queries. I can recognize the struggles of a model. <br>
 
 ## File Description
 * **Sample task and solution**: This file contains a sample task and the solution. The task requires comprehending a biphasic oxygen hemoglobin binding curve, transforming linear axes to log axes, applying the correct form of the Hill equation, and calculating the final values of the partial pressures of oxygen at half saturation for hemoglobin and myoglobin. <br>
