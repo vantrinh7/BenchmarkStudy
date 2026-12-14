@@ -10,7 +10,7 @@ This sample task is difficult for multiple reasons. <br>
 * **Interpreting and transforming graphs**: This task requires the interpretation of a biphasic graph, which is uncommon and rather difficult to comprehend. Transforming axes and generating a completely new graph to solve the problem adds another layer of difficulty, as models can struggle to come up with graph generation as a step to solving the problem. <br>
 * **Potential for many related difficult tasks and capabilities**:
   * Example additional tasks: evaluating the role of hemoglobin mutations, applying oxygen-hemoglobin modeling to physiology, and examining the thermodynamics of oxygen-hemoglobin binding.
-  * Example additional capabilities to be tested: converting between challenging graphs (such as between sigmoidal and biphasic graphs), evaluating datasets from an aggregate of different experimental techniques, and deriving new equations from existing equations.
+  * Example additional capabilities to be tested: evaluating datasets from an aggregate of different experimental techniques, converting between challenging graphs (such as between sigmoidal and biphasic graphs), and deriving new equations from existing equations.
 
 ## Expertise
 My expertise is provided in the following. <br>
