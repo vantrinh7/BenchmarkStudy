@@ -8,8 +8,8 @@ This sample task is difficult for multiple reasons. <br>
 * **Easily confused mathematical notations**: There are multiple versions of the equation used in the task (resulting from extensive studies in the field). The model needs to select the correct version among very closely related and easily confused versions. <br> 
 * **Multi-step problem solving**: Solving problems that require multiple steps to reach the conclusion is a way to stump the models. The models may oversimplify the problem, remove necessary steps, and reach a wrong conclusion.  <br>
 * **Interpreting and transforming graphs**: This task requires the interpretation of a biphasic graph, which is uncommon and rather difficult to comprehend. Transforming axes and generating a completely new graph to solve the problem adds another layer of difficulty, as models can struggle to come up with graph generation as a step to solving the problem. <br>
-* **Potential for examining many related difficult questions and capabilities**:
-  * Example additional questions: using data from different hemoglobin mutations, evaluating the transition of hemoglobin from low affinity to high affinity state, and examining allosteric effectors.
+* **Potential for examining many related difficult tasks and capabilities**:
+  * Example additional tasks: using data from different hemoglobin mutations, evaluating the transition of hemoglobin from low affinity to high affinity state, and examining allosteric effectors.
   * Example additional capabilities to be tested: converting between challenging graphs (such as between sigmoidal and biphasic graphs), evaluating datasets from an aggregate of different experimental techniques, and deriving new equations from existing equations.
 
 ## Expertise
