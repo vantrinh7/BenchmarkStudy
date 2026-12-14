@@ -1,6 +1,6 @@
 # Benchmark Study
 
-This study investigates the cooperative binding of oxygen to hemoglobin, focusing on the application of the Hill and Adair equations to modeling oxygen-hemoglobin interactions. Protein-ligand binding is a foundational concept in biochemistry with critical implications for human physiology. Deepening our understanding of these oxygen binding mechanisms supports the advancement of biomedical applications and therapeutic interventions for respiratory and cardiovascular diseases.
+At the present, this study investigates the cooperative binding of oxygen to hemoglobin, focusing on the application of the Hill and Adair equations to modeling oxygen-hemoglobin interactions. Protein-ligand binding is a foundational concept in biochemistry with critical implications for human physiology. Deepening our understanding of these oxygen binding mechanisms supports the advancement of biomedical applications and therapeutic interventions for respiratory and cardiovascular diseases.
 
 ## Difficulty breakdown
 This sample task is difficult for multiple reasons. <br>
