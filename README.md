@@ -2,13 +2,6 @@
 
 At the present, this study investigates the cooperative binding of oxygen to hemoglobin and its implications in human pathophysiology. Protein-ligand binding is a foundational concept in biochemistry with critical implications for human physiology. Deepening our understanding of these oxygen binding mechanisms supports the advancement of biomedical applications and therapeutic interventions for respiratory and cardiovascular diseases.
 
-## Difficulty breakdown
-This sample task is difficult for multiple reasons. <br>
-* **Advanced biochemical concepts and areas of active research**: Topics requiring not just advanced knowledge but also research skills can stump models. <br>
-* **Easily confused mathematical notations**: There are multiple versions of the Hill equation in research studies. The model needs to select the correct version among very closely related and easily confused versions. <br> 
-* **Multi-step problem solving**: Solving problems that require multiple steps to reach the conclusion is a way to stump the models. The models may oversimplify the problem, remove necessary steps, and reach a wrong conclusion.  <br>
-* **Interpreting and transforming graphs**: This task requires the interpretation of a biphasic graph, which is uncommon and rather difficult to comprehend. Transforming axes and generating a completely new graph to solve the problem adds another layer of difficulty, as models can struggle to come up with graph generation as a step to solving the problem. <br>
-
 ## Expertise
 My expertise is provided in the following. <br>
 * **Basic science knowledge**: With a background in molecular biochemistry, I can provide expertise in questions that command the use of textbook biochemistry knowledge. <br>
