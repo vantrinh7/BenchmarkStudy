@@ -8,9 +8,6 @@ This sample task is difficult for multiple reasons. <br>
 * **Easily confused mathematical notations**: There are multiple versions of the equation used in the task (resulting from extensive studies in the field). The model needs to select the correct version among very closely related and easily confused versions. <br> 
 * **Multi-step problem solving**: Solving problems that require multiple steps to reach the conclusion is a way to stump the models. The models may oversimplify the problem, remove necessary steps, and reach a wrong conclusion.  <br>
 * **Interpreting and transforming graphs**: This task requires the interpretation of a biphasic graph, which is uncommon and rather difficult to comprehend. Transforming axes and generating a completely new graph to solve the problem adds another layer of difficulty, as models can struggle to come up with graph generation as a step to solving the problem. <br>
-* **Potential for many related difficult tasks and capabilities**:
-  * Example additional tasks: evaluating the role of hemoglobin mutations, applying oxygen-hemoglobin modeling to physiology, and examining the thermodynamics of oxygen-hemoglobin binding.
-  * Example additional capabilities to be tested: evaluating datasets from an aggregate of different experimental techniques, converting between challenging graphs (such as between sigmoidal and biphasic graphs), and deriving new equations from existing equations.
 
 ## Expertise
 My expertise is provided in the following. <br>
@@ -26,7 +23,11 @@ My expertise is provided in the following. <br>
   
 * **Analysis of responses from current frontier models (Claude, ChatGPT, Gemini)**: This file contains the responses from Claude Sonnet 5.5., GPT 6, and Gemini 3.8 Flash when presented with the task and an analysis of the responses. 
 
-* **Additional tasks (ubiquitinstructure.ipynb)**: This is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from the Jupyter Notebook file and shows the molecular structure of ubiquitin and several red bubbles as atoms of interest.
+* **Potential related difficult tasks and capabilities**:
+  * Example additional tasks: evaluating the role of hemoglobin mutations, applying oxygen-hemoglobin modeling to physiology, and examining the thermodynamics of oxygen-hemoglobin binding.
+  * Example additional capabilities to be tested: evaluating datasets from an aggregate of different experimental techniques, converting between challenging graphs (such as between sigmoidal and biphasic graphs), and deriving new equations from existing equations.
+
+ubiquitinstructure.ipynb is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from the Jupyter Notebook file and shows the molecular structure of ubiquitin and several red bubbles as atoms of interest.
 
 
 <img src="structure.gif" width="400">
