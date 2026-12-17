@@ -27,7 +27,7 @@ My expertise is provided in the following. <br>
   * Example additional tasks: evaluating the role of hemoglobin mutations, applying oxygen-hemoglobin modeling to physiology, and examining the thermodynamics of oxygen-hemoglobin binding.
   * Example additional capabilities to be tested: evaluating datasets from an aggregate of different experimental techniques, converting between challenging graphs (such as between sigmoidal and biphasic graphs), and deriving new equations from existing equations.
 
-"ubiquitinstructure.ipynb" is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from the Jupyter Notebook file and shows the molecular structure of ubiquitin and several red bubbles as atoms of interest.
+"ubiquitinstructure.ipynb" is a preview to a task evaluating the conjugation of ubiquitin to denatured hemoglobin. The following image was generated from the Jupyter Notebook file and shows the molecular structure of ubiquitin and red bubbles as atoms of interest.
 
 
 <img src="structure.gif" width="400">
